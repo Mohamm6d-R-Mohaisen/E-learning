@@ -1,0 +1,1 @@
+<img src="{{ $instance->image }}" alt="" style="width: 130px;">
